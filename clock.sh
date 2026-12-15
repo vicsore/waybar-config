@@ -1,7 +1,7 @@
 #!/bin/bash
 
 hour=$(date +%H)
-time=$(date +"   %H:%M - %d/%m-%Y   ")
+time=$(date +"%H:%M - %d/%m-%Y")
 tooltip=$(date +%A)
 
 if ((6 <= hour && hour < 18)); then
