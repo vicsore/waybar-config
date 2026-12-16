@@ -5,6 +5,7 @@ This waybar configuration features the four visible modules in the following ord
 2. pulseaudio
 3. battery
 4. custom/clock
+5. tray
 
 Changes to pulseaudio:
 * The background is dark blue.

@@ -30,8 +30,8 @@
         "sway/language",
         "battery",
         "battery#bat2",
-        "custom/clock"
-    //    "tray",
+        "custom/clock",
+        "tray"
     //    "custom/power"
     ],
     // Modules configuration
