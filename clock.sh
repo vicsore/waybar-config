@@ -13,7 +13,7 @@ else
 fi
 
 # Play sound dependent on battery level
-if ((battery_level == 15)); then
+if ((battery_level <= 15)); then
 	paplay sounds/bad-sound.mp3
 fi
 
