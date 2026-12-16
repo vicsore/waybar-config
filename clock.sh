@@ -14,7 +14,7 @@ fi
 
 # Play sound dependent on battery level
 if ((battery_level <= 15)); then
-	paplay sounds/bad-sound.mp3
+	paplay ~/.config/waybar/sounds/bad-sound.mp3
 fi
 
 # Format: {"text":"$time", "class":"$color", "tooltip":"$tooltip"}
