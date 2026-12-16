@@ -134,8 +134,9 @@
     },
 	"custom/clock": {
 		"exec": "~/.config/waybar/clock.sh",
-		"interval": 1,
-		"return-type": "json"
+		"interval": 60,
+		"return-type": "json",
+		"on-click": "paplay sounds/bad-sound.mp3"
 	},
     "clock": {
         // "timezone": "America/New_York",
