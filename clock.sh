@@ -4,6 +4,7 @@ hour=$(date +%H)
 time=$(date +"%H:%M - %d/%m-%Y")
 tooltip=$(date +%A)
 battery_level=$(cat /sys/class/power_supply/BAT0/capacity)
+is_plugged_in=$(cat /sys/class/power_supply/AC0/online)
 
 # Decide color theme
 if ((6 <= hour && hour < 18)); then
@@ -13,7 +14,7 @@ else
 fi
 
 # Play sound dependent on battery level
-if ((battery_level <= 15)); then
+if ((battery_level <= 15 && is_plugged_in == 0)); then
 	paplay ~/.config/waybar/sounds/bad-sound.mp3
 fi
 
