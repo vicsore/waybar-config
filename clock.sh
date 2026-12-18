@@ -15,7 +15,9 @@ fi
 
 # Play sound dependent on battery level
 if ((battery_level <= 15 && is_plugged_in == 0)); then
-	paplay ~/.config/waybar/sounds/bad-sound.mp3
+	paplay ~/.config/waybar/sounds/battery-low.mp3
+elif ((battery_level <= 5 && is_plugged_in == 0)); then
+	paplay ~/.config/waybar/sounds/battery-critical.mp3
 fi
 
 # Format: {"text":"$time", "class":"$color", "tooltip":"$tooltip"}

@@ -136,7 +136,7 @@
 		"exec": "~/.config/waybar/clock.sh",
 		"interval": 60,
 		"return-type": "json",
-		"on-click": "paplay ~/.config/waybar/sounds/bad-sound.mp3"
+		"on-click": "paplay ~/.config/waybar/sounds/good-sound.mp3"
 	},
     "clock": {
         // "timezone": "America/New_York",
