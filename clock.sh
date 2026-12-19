@@ -1,6 +1,6 @@
 #!/bin/bash
 
-hour=$(date +%H)
+hour=$(date +%-H)
 time=$(date +"%H:%M - %d/%m-%Y")
 tooltip=$(date +"%A")
 battery_level=$(cat /sys/class/power_supply/BAT0/capacity)
